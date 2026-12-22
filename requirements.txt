@@ -1,9 +1,10 @@
-streamlit
-joblib
-scikit-learn==1.6.1
-pandas
+fastapi
+uvicorn[standard]
+python-multipart
 numpy
+pandas
+scikit-learn
+joblib
+pillow
 opencv-python-headless
 easyocr
-plotly
-openpyxl
