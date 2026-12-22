@@ -1,0 +1,8 @@
+@'
+__pycache__/
+*.py[cod]
+.pytest_cache/
+frontend/out/
+.env
+.env.*
+'@ | Add-Content -Path .gitignore -Encoding UTF8
